@@ -1,0 +1,9 @@
+{
+  "name": "my-plugin",
+  "version": "1.0.0",
+  "description": "Team-ready bundle of skills, agents, hooks, and slash commands.",
+  "skills": ["build", "ship"],
+  "agents": ["code-reviewer"],
+  "hooks": ["pre-tool-use"],
+  "commands": ["ship"]
+}
